@@ -1,11 +1,12 @@
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Random;
 import java.util.Scanner;
-
 
 public class ConsultorApi {
     public static void main(String[] args) {
 
+        Random random = new Random();
         Scanner scan = new Scanner(System.in);
         int opcao = -1;
 
@@ -27,6 +28,7 @@ public class ConsultorApi {
             System.out.println(" 4- Consultar Todas");
             System.out.println(" 5- Contador de APIs");
             System.out.println(" 6- Histórico");
+            System.out.println(" 7- Consulta Surpresa!");
             System.out.println(" 0- Sair");
 
             System.out.println("========================");
@@ -83,8 +85,6 @@ public class ConsultorApi {
 
                     consultarTodas();
 
-                    
-
                     contadorCep++;
                     contadorDdd++;
                     contadorFato++;
@@ -118,6 +118,32 @@ public class ConsultorApi {
                     }
                     System.out.println(" ");
                     System.out.println("===========================");
+
+                    break;
+
+                case 7:
+
+                    System.out.println("==== Api Surpresa ======");
+
+                    int escolha = random.nextInt(3);
+                    Scanner scanR = new Scanner(System.in);
+
+                    switch (escolha) {
+                        case 1:
+
+                        BuscarCepConsumer cepRandom = new BuscarCepConsumer();
+                        cepRandom.buscarCep(cep);
+
+                            break;
+                        case 2:
+
+                            break;
+                        case 3:
+
+                            break;
+                        default:
+                            throw new AssertionError();
+                    }
 
                     break;
 
