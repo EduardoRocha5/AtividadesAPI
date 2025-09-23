@@ -7,7 +7,10 @@ import javax.net.ssl.HttpsURLConnection;
 
 public class FatoGato {
     public void buscarFato() {
+
         try {
+
+            
 
             String sUrlTexto = "https://meowfacts.herokuapp.com/?lang=por-br ";
 
